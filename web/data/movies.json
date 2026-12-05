@@ -3,8 +3,8 @@
   "sync_interval": "1h",
   "sync_interval_seconds": 3600,
   "source": "Example catalog — not verified cinema schedules",
-  "last_synced_at": "2026-12-05T16:56:56.746Z",
-  "next_sync_at": "2026-12-05T17:56:56.746Z",
+  "last_synced_at": "2026-12-05T23:01:51.408Z",
+  "next_sync_at": "2026-12-06T00:01:51.408Z",
   "total_movies": 12,
   "total_cinemas_covered": 13,
   "movies": [
